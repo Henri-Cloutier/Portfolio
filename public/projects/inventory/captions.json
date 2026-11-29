@@ -1,0 +1,22 @@
+{
+  "01_dashboard.png": {
+    "fr": "Tableau de bord avec accès aux outils de gestion et aux codes-barres.",
+    "en": "Dashboard with access to inventory tools and barcode features."
+  },
+  "02_inventorySearch.png": {
+    "fr": "Recherche dans l’inventaire avec filtres et résultats détaillés.",
+    "en": "Inventory search with filters and detailed results."
+  },
+  "03_inventoryManagement.png": {
+    "fr": "Gestion des boîtes et consultation des articles par emplacement.",
+    "en": "Manage boxes and browse items by storage location."
+  },
+  "04_boxManagement.png": {
+    "fr": "Détails d’une boîte et des articles qu’elle contient.",
+    "en": "Box details and the items stored inside."
+  },
+  "05_codePrint.png": {
+    "fr": "Préparation des étiquettes de codes-barres pour l’impression.",
+    "en": "Prepare barcode labels for printing."
+  }
+}

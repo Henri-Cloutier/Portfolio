@@ -1,0 +1,18 @@
+{
+  "01_dashboard.png": {
+    "fr": "Tableau de bord des requêtes avec indicateurs et graphiques.",
+    "en": "Request dashboard with summary metrics and charts."
+  },
+  "02_chatroom.png": {
+    "fr": "Conversation d’équipe associée à une requête.",
+    "en": "Team conversation associated with a request."
+  },
+  "03_contractsDocumentation.png": {
+    "fr": "Consultation d’une entente et de la documentation de ses activités.",
+    "en": "View an agreement and documentation of its activities."
+  },
+  "04_permissionAdministration.png": {
+    "fr": "Configuration des permissions par rôle pour les sections du tableau de bord.",
+    "en": "Configure role-based permissions for dashboard sections."
+  }
+}

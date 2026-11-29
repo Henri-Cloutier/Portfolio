@@ -24,7 +24,7 @@ import { Component } from '@angular/core';
           <span class="contact-action" i18n="@@contactEmailAction">Envoyer un courriel</span>
         </a>
 
-        <a class="contact-card" href="tel:+15551234567">
+        <a class="contact-card" href="tel:+14384084568">
           <span class="contact-label" i18n="@@contactPhoneLabel">Téléphone</span>
           <strong>+1 (438) 408-4568</strong>
           <span class="contact-action" i18n="@@contactPhoneAction">Appeler</span>

@@ -66,6 +66,34 @@
         <source>Chargement du projet...</source>
         <target>Loading project...</target>
       </trans-unit>
+      <trans-unit id="projectVisitWebsite">
+        <source>Visiter le site du projet</source>
+        <target>Visit project website</target>
+      </trans-unit>
+      <trans-unit id="projectGallery">
+        <source>Galerie d’images</source>
+        <target>Image gallery</target>
+      </trans-unit>
+      <trans-unit id="projectGalleryLoadError">
+        <source>Les images de ce projet n’ont pas pu être chargées.</source>
+        <target>Images for this project could not be loaded.</target>
+      </trans-unit>
+      <trans-unit id="projectImagePreview">
+        <source>Agrandissement de l’image</source>
+        <target>Image preview</target>
+      </trans-unit>
+      <trans-unit id="projectImagePreviewClose">
+        <source>Fermer l’aperçu</source>
+        <target>Close image preview</target>
+      </trans-unit>
+      <trans-unit id="projectPreviousImage">
+        <source>Image précédente</source>
+        <target>Previous image</target>
+      </trans-unit>
+      <trans-unit id="projectNextImage">
+        <source>Image suivante</source>
+        <target>Next image</target>
+      </trans-unit>
       <trans-unit id="projectLoadError">
         <source>Le contenu de ce projet n’a pas pu être chargé.</source>
         <target>This project content could not be loaded.</target>

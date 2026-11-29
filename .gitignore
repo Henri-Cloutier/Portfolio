@@ -39,6 +39,9 @@ testem.log
 /typings
 __screenshots__/
 
+# Generated from project image folders
+/public/projects/*/gallery.json
+
 # System files
 .DS_Store
 Thumbs.db

@@ -28,7 +28,7 @@ npm install
 npm start
 ```
 
-L'application est ensuite disponible en français à l'adresse <http://localhost:4200>. Pour la servir en anglais pendant le développement, utilisez `ng serve --configuration english`.
+L'application est ensuite disponible en français à l'adresse <http://localhost:4200>. Pour la servir en anglais pendant le développement, utilisez `npm start -- --configuration english`.
 
 ## Commandes disponibles
 
@@ -65,6 +65,21 @@ src/
 ## Langues
 
 L'interface utilise l'i18n intégré à Angular. Le build de production génère la version française à la racine et la version anglaise sous `/en/`; les boutons FR/EN de la barre de navigation changent de version en conservant la page courante. Les détails des projets utilisent `public/projects/<slug>.md` pour le français et `public/projects/<slug>.en.md` pour l'anglais. Les traductions de l'interface anglaise sont dans `src/locale/messages.en.xlf`.
+
+Pour afficher un lien bien visible vers le site d'un projet, ajoutez son URL comme propriété `websiteUrl` dans l'entrée correspondante du tableau `projects` dans `src/app/pages/projects.ts`. Le lien est masqué lorsqu'aucune URL n'est configurée.
+
+Pour ajouter des images à une galerie, placez-les dans `public/projects/<slug>/`, où `<slug>` est le nom du fichier Markdown sans son extension (par exemple `public/projects/inventory/` à côté de `inventory.md`). Les fichiers `.apng`, `.avif`, `.bmp`, `.gif`, `.ico`, `.jpg`, `.jpeg`, `.png`, `.svg` et `.webp` sont inclus automatiquement. Ils apparaissent sous le texte du projet, en ordre alphabétique; leur nom sert de texte alternatif, donc utilisez des noms descriptifs. Les manifests de galerie sont générés avant `npm start`, `npm run watch` et `npm run build`, ainsi que dans les builds Docker.
+
+Pour afficher une courte description sous l'image agrandie, ajoutez `captions.json` dans le dossier du projet. Ne modifiez pas `gallery.json`, qui est généré automatiquement. Les descriptions sont traduites selon la langue affichée; associez chaque nom de fichier à un texte `fr` et `en` :
+
+```json
+{
+  "image.png": {
+    "fr": "Description française de l'image.",
+    "en": "English description of the image."
+  }
+}
+```
 
 ## Auteur
 

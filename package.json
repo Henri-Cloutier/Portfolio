@@ -3,8 +3,11 @@
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
+    "prestart": "node scripts/generate-project-galleries.mjs",
     "start": "ng serve",
+    "prebuild": "node scripts/generate-project-galleries.mjs",
     "build": "ng build",
+    "prewatch": "node scripts/generate-project-galleries.mjs",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
     "lint": "ng lint"

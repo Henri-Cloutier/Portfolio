@@ -21,7 +21,11 @@ export const routes: Routes = [
   ...projects.map((project) => ({
     path: `projects/${project.slug}`,
     component: ProjectPage,
-    data: { markdownFile: project.markdownFile },
+    data: {
+      markdownFile: project.markdownFile,
+      projectSlug: project.slug,
+      websiteUrl: project.websiteUrl,
+    },
   })),
   {
     path: '**',
