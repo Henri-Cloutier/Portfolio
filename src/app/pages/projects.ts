@@ -266,7 +266,6 @@ export class ProjectsPage {
         aria-label="Agrandissement de l’image"
         i18n-aria-label="@@projectImagePreview"
         [attr.aria-describedby]="selectedImage()?.description ? 'image-preview-description' : null"
-        (keydown)="onImagePreviewKeydown($event)"
         (close)="onImagePreviewClosed()"
       >
         <button
@@ -275,6 +274,7 @@ export class ProjectsPage {
           aria-label="Fermer l’aperçu"
           i18n-aria-label="@@projectImagePreviewClose"
           (click)="closeImagePreview()"
+          (keydown)="onImagePreviewKeydown($event)"
         >
           <span aria-hidden="true">×</span>
         </button>
@@ -285,6 +285,7 @@ export class ProjectsPage {
             aria-label="Image précédente"
             i18n-aria-label="@@projectPreviousImage"
             (click)="showPreviousImage()"
+            (keydown)="onImagePreviewKeydown($event)"
           >
             <span aria-hidden="true">‹</span>
           </button>
@@ -294,6 +295,7 @@ export class ProjectsPage {
             aria-label="Image suivante"
             i18n-aria-label="@@projectNextImage"
             (click)="showNextImage()"
+            (keydown)="onImagePreviewKeydown($event)"
           >
             <span aria-hidden="true">›</span>
           </button>
