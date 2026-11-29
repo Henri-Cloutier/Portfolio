@@ -66,7 +66,7 @@ src/
 
 L'interface utilise l'i18n intégré à Angular. Le build de production génère la version française à la racine et la version anglaise sous `/en/`; les boutons FR/EN de la barre de navigation changent de version en conservant la page courante. Les détails des projets utilisent `public/projects/<slug>.md` pour le français et `public/projects/<slug>.en.md` pour l'anglais. Les traductions de l'interface anglaise sont dans `src/locale/messages.en.xlf`.
 
-Pour afficher un lien bien visible vers le site d'un projet, ajoutez son URL comme propriété `websiteUrl` dans l'entrée correspondante du tableau `projects` dans `src/app/pages/projects.ts`. Le lien est masqué lorsqu'aucune URL n'est configurée.
+Pour afficher un lien bien visible vers le site d'un projet sur la carte et sa page de détails, ajoutez son URL complète (avec `https://`) comme propriété `websiteUrl` dans l'entrée correspondante du tableau `projects` dans `src/app/pages/projects.ts`. Le lien est masqué lorsqu'aucune URL n'est configurée.
 
 Pour ajouter des images à une galerie, placez-les dans `public/projects/<slug>/`, où `<slug>` est le nom du fichier Markdown sans son extension (par exemple `public/projects/inventory/` à côté de `inventory.md`). Les fichiers `.apng`, `.avif`, `.bmp`, `.gif`, `.ico`, `.jpg`, `.jpeg`, `.png`, `.svg` et `.webp` sont inclus automatiquement. Ils apparaissent sous le texte du projet, en ordre alphabétique; leur nom sert de texte alternatif, donc utilisez des noms descriptifs. Les manifests de galerie sont générés avant `npm start`, `npm run watch` et `npm run build`, ainsi que dans les builds Docker.
 

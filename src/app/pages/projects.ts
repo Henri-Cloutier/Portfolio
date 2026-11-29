@@ -28,11 +28,13 @@ export const projects: readonly Project[] = [
     slug: 'inventory',
     title: $localize`:@@projectInventory:Gestion d'inventaire`,
     markdownFile: 'inventory.md',
+    websiteUrl: 'https://inventory.henricloutier.com',
   },
   {
     slug: 'calendar',
     title: $localize`:@@projectCalendar:Calendrier prévisionnel`,
     markdownFile: 'calendar.md',
+    websiteUrl: 'https://calendar.henricloutier.com',
   },
   {
     slug: 'management',
@@ -65,14 +67,27 @@ export const projects: readonly Project[] = [
         i18n-aria-label="@@projectsAriaLabel"
       >
         @for (project of projects; track project.slug) {
-          <a class="project-card" [routerLink]="['/projects', project.slug]">
-            <span class="project-label" i18n="@@projectsProjectLabel">Projet</span>
-            <h2>{{ project.title }}</h2>
-            <span class="project-action">
-              <span i18n="@@projectsOpen">Voir le projet</span>
-              <span aria-hidden="true">→</span>
-            </span>
-          </a>
+          <article class="project-card">
+            <a class="project-card-link" [routerLink]="['/projects', project.slug]">
+              <span class="project-label" i18n="@@projectsProjectLabel">Projet</span>
+              <h2>{{ project.title }}</h2>
+              <span class="project-action">
+                <span i18n="@@projectsOpen">Voir le projet</span>
+                <span aria-hidden="true">→</span>
+              </span>
+            </a>
+            @if (project.websiteUrl) {
+              <a
+                class="project-card-website-link"
+                [href]="project.websiteUrl"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span i18n="@@projectVisitWebsite">Visiter le site du projet</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            }
+          </article>
         }
       </section>
     </main>
@@ -132,8 +147,6 @@ export const projects: readonly Project[] = [
       border-radius: 16px;
       background: #fffff2;
       padding: 28px;
-      color: #01161e;
-      text-decoration: none;
       transition:
         transform 160ms ease,
         background 160ms ease;
@@ -142,6 +155,22 @@ export const projects: readonly Project[] = [
     .project-card:hover {
       transform: translateY(-4px);
       background: #ececdf;
+    }
+
+    .project-card-link {
+      display: flex;
+      width: 100%;
+      flex: 1;
+      flex-direction: column;
+      align-items: flex-start;
+      color: #01161e;
+      text-decoration: none;
+    }
+
+    .project-card-link:focus-visible,
+    .project-card-website-link:focus-visible {
+      outline: 3px solid #508484;
+      outline-offset: 3px;
     }
 
     .project-card h2 {
@@ -157,6 +186,26 @@ export const projects: readonly Project[] = [
       margin-top: auto;
       color: #356b6b;
       font-weight: 750;
+    }
+
+    .project-card-website-link {
+      display: flex;
+      width: 100%;
+      min-height: 46px;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 18px;
+      border-radius: 10px;
+      background: #01161e;
+      padding: 12px 16px;
+      color: #fffff2;
+      font-weight: 750;
+      text-decoration: none;
+      transition: background 160ms ease;
+    }
+
+    .project-card-website-link:hover {
+      background: #356b6b;
     }
 
     @media (max-width: 700px) {
